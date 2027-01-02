@@ -1,0 +1,2965 @@
+{
+ "breakouts": {
+  "_seeded": true,
+  "done": [
+   "401910076",
+   "401910078",
+   "401910080",
+   "401910085",
+   "401910081",
+   "401910082",
+   "401910079",
+   "401910088",
+   "401910083",
+   "401910084",
+   "401910086",
+   "401910087",
+   "401910089",
+   "401909450",
+   "401909451",
+   "401909452",
+   "401909453",
+   "401937096",
+   "401937097",
+   "401937098",
+   "401937099",
+   "401937101",
+   "401937100",
+   "401937102",
+   "401937103",
+   "401937104",
+   "401937105",
+   "401937106",
+   "401937079",
+   "401937080",
+   "401938680",
+   "401937109",
+   "401937108",
+   "401937107",
+   "401937111",
+   "401937110",
+   "401937112",
+   "401938765",
+   "401937113",
+   "401937114",
+   "401937116",
+   "401937115",
+   "401937117",
+   "401909456",
+   "401910090",
+   "401910091",
+   "401910092",
+   "401910093",
+   "401910094",
+   "401910095",
+   "401910096",
+   "401910097",
+   "401910098",
+   "401910099",
+   "401910100",
+   "401910101",
+   "401910102",
+   "401910103",
+   "401910106",
+   "401910104",
+   "401910105",
+   "401910107",
+   "401910109",
+   "401910108",
+   "401910110",
+   "401910111",
+   "401910112",
+   "401910113",
+   "401910114",
+   "401910115",
+   "401910116",
+   "401910118",
+   "401910119",
+   "401910120",
+   "401910121",
+   "401910117",
+   "401910123",
+   "401910122",
+   "401910127",
+   "401910124",
+   "401910125",
+   "401910126",
+   "401910128",
+   "401910129",
+   "401910131",
+   "401910130",
+   "401910132",
+   "401910133",
+   "401910135",
+   "401910139",
+   "401910136",
+   "401910138",
+   "401910137",
+   "401910140",
+   "401910141",
+   "401910143",
+   "401910134",
+   "401910142",
+   "401910144",
+   "401910145",
+   "401910146",
+   "401910147",
+   "401910148",
+   "401910149",
+   "401910150",
+   "401910151",
+   "401910153",
+   "401910152",
+   "401910154",
+   "401910155",
+   "401910157",
+   "401910156",
+   "401910158",
+   "401910160",
+   "401910161",
+   "401910159",
+   "401910162",
+   "401910163",
+   "401910166",
+   "401910165",
+   "401910164",
+   "401910167",
+   "401910168",
+   "401910169",
+   "401910170",
+   "401910171",
+   "401910172",
+   "401910174",
+   "401910173",
+   "401910177",
+   "401910178",
+   "401910176",
+   "401910179",
+   "401910175",
+   "401910182",
+   "401910180",
+   "401910181",
+   "401910183",
+   "401910184",
+   "401910185",
+   "401910186",
+   "401909097",
+   "401909098",
+   "401909099",
+   "401909100",
+   "401909101",
+   "401910187",
+   "401910188",
+   "401910189",
+   "401910190",
+   "401910191",
+   "401910192",
+   "401910193",
+   "401910194",
+   "401910195",
+   "401910196",
+   "401910199",
+   "401910200",
+   "401910198",
+   "401910197",
+   "401910202",
+   "401910201",
+   "401910203",
+   "401910204",
+   "401910205",
+   "401910206",
+   "401910207",
+   "401910208",
+   "401910209",
+   "401910210",
+   "401910212",
+   "401910211",
+   "401910213",
+   "401910216",
+   "401910215",
+   "401910214",
+   "401910217",
+   "401910218",
+   "401910219",
+   "401910220",
+   "401910221",
+   "401910222",
+   "401910223",
+   "401910224",
+   "401910225",
+   "401910226",
+   "401910227",
+   "401910228",
+   "401910229",
+   "401910230",
+   "401910231",
+   "401910232",
+   "401910233",
+   "401910234",
+   "401910235",
+   "401910237",
+   "401910236",
+   "401910238",
+   "401910239",
+   "401910240"
+  ],
+  "recent": [
+   {
+    "espn_id": "5144091",
+    "fp": 54.2,
+    "key_out": [
+     "Zion Williamson",
+     "Michael Porter Jr."
+    ],
+    "line": "27 pts, 6 reb, 4 ast, 5 stl in 39 min",
+    "player": "Jeremiah Fears",
+    "pos": "PG/SG",
+    "rank": 162,
+    "score": "LAL 116 \u2013 NO 111",
+    "sleeper_id": "4750",
+    "started": true,
+    "team": "NO",
+    "tier": "STRONG BUY",
+    "ts": 1798774347.5836005
+   },
+   {
+    "espn_id": "4683634",
+    "fp": 36.0,
+    "key_out": [
+     "Zion Williamson",
+     "Michael Porter Jr."
+    ],
+    "line": "20 pts, 5 reb, 4 ast, 2 stl, 2 3PM in 27 min",
+    "player": "Bennedict Mathurin",
+    "pos": "SF/SG",
+    "rank": 137,
+    "score": "LAL 116 \u2013 NO 111",
+    "sleeper_id": "2435",
+    "started": false,
+    "team": "NO",
+    "tier": "BUY",
+    "ts": 1798774347.5836105
+   },
+   {
+    "espn_id": "3907498",
+    "fp": 20.7,
+    "key_out": [
+     "Walker Kessler"
+    ],
+    "line": "3 pts, 1 reb, 1 ast, 5 stl in 22 min",
+    "player": "Matisse Thybulle",
+    "pos": "SF/SG",
+    "rank": 543,
+    "score": "LAL 116 \u2013 NO 111",
+    "sleeper_id": "2017",
+    "started": true,
+    "team": "LAL",
+    "tier": "BUY",
+    "ts": 1798774347.583617
+   },
+   {
+    "espn_id": "4683778",
+    "fp": 38.7,
+    "key_out": [
+     "Jalen Williams",
+     "Chet Holmgren"
+    ],
+    "line": "24 pts, 6 reb, 3 ast, 6 3PM in 34 min",
+    "player": "Jared McCain",
+    "pos": "PG/SG",
+    "rank": 166,
+    "score": "MIA 109 \u2013 OKC 114",
+    "sleeper_id": "2713",
+    "started": true,
+    "team": "OKC",
+    "tier": "STRONG BUY",
+    "ts": 1798774714.615673
+   },
+   {
+    "espn_id": "4278053",
+    "fp": 35.1,
+    "key_out": [
+     "Andrew Wiggins"
+    ],
+    "line": "12 pts, 3 reb, 7 ast, 2 blk in 32 min",
+    "player": "Davion Mitchell",
+    "pos": "PG/SG",
+    "rank": 231,
+    "score": "MIA 109 \u2013 OKC 114",
+    "sleeper_id": "2301",
+    "started": true,
+    "team": "MIA",
+    "tier": "STRONG BUY",
+    "ts": 1798774714.6156805
+   },
+   {
+    "espn_id": "4278402",
+    "fp": 29.3,
+    "key_out": [
+     "Dejounte Murray",
+     "Mark Williams",
+     "Dillon Brooks"
+    ],
+    "line": "14 pts, 4 reb, 3 ast, 2 stl, 2 3PM in 25 min",
+    "player": "Jordan Goodwin",
+    "pos": "SF/SG",
+    "rank": 275,
+    "score": "NY 102 \u2013 PHX 121",
+    "sleeper_id": "2341",
+    "started": false,
+    "team": "PHX",
+    "tier": "BUY",
+    "ts": 1798778500.7577531
+   },
+   {
+    "espn_id": "5104155",
+    "fp": 36.0,
+    "key_out": [
+     "Kristaps Porzingis",
+     "Kyshawn George",
+     "Draymond Green"
+    ],
+    "line": "16 pts, 5 reb, 2 ast, 2 stl, 2 blk, 2 3PM in 29 min",
+    "player": "Bilal Coulibaly",
+    "pos": "PF/SF",
+    "rank": 183,
+    "score": "SA 120 \u2013 WSH 101",
+    "sleeper_id": "2565",
+    "started": true,
+    "team": "WSH",
+    "tier": "STRONG BUY",
+    "ts": 1798849333.99411
+   },
+   {
+    "espn_id": "5093267",
+    "fp": 61.0,
+    "key_out": [
+     "Scottie Barnes",
+     "Kawhi Leonard",
+     "Jakob Poeltl"
+    ],
+    "line": "28 pts, 5 reb, 2 ast, 8 stl, 2 3PM in 29 min",
+    "player": "Collin Murray-Boyles",
+    "pos": "C/PF",
+    "rank": 139,
+    "score": "LAC 95 \u2013 TOR 130",
+    "sleeper_id": "4755",
+    "started": true,
+    "team": "TOR",
+    "tier": "STRONG BUY",
+    "ts": 1798858947.116505
+   },
+   {
+    "espn_id": "5149115",
+    "fp": 33.8,
+    "key_out": [
+     "Scottie Barnes",
+     "Kawhi Leonard",
+     "Jakob Poeltl"
+    ],
+    "line": "8 pts, 14 reb, 4 ast in 31 min",
+    "player": "Allen Graves",
+    "pos": "C/PF/SF",
+    "rank": 241,
+    "score": "LAC 95 \u2013 TOR 130",
+    "sleeper_id": "4880",
+    "started": true,
+    "team": "TOR",
+    "tier": "STRONG BUY",
+    "ts": 1798858947.1165159
+   },
+   {
+    "espn_id": "5254165",
+    "fp": 30.8,
+    "key_out": [
+     "Darius Garland"
+    ],
+    "line": "27 pts, 4 reb, 2 ast, 6 3PM in 30 min",
+    "player": "Keaton Wagler",
+    "pos": "PG/SG",
+    "rank": 180,
+    "score": "LAC 95 \u2013 TOR 130",
+    "sleeper_id": "4881",
+    "started": true,
+    "team": "LAC",
+    "tier": "STRONG BUY",
+    "ts": 1798858947.1165235
+   },
+   {
+    "espn_id": "4277847",
+    "fp": 36.7,
+    "key_out": [
+     "Paolo Banchero",
+     "Franz Wagner"
+    ],
+    "line": "20 pts, 6 reb, 3 ast, 2 blk, 4 3PM in 35 min",
+    "player": "Wendell Carter Jr.",
+    "pos": "C/PF",
+    "rank": 182,
+    "score": "ORL 104 \u2013 DET 119",
+    "sleeper_id": "1883",
+    "started": true,
+    "team": "ORL",
+    "tier": "STRONG BUY",
+    "ts": 1798859134.4867907
+   },
+   {
+    "espn_id": "4395702",
+    "fp": 32.2,
+    "key_out": [
+     "Cade Cunningham",
+     "John Collins"
+    ],
+    "line": "14 pts, 6 reb, 6 ast in 28 min",
+    "player": "Isaiah Joe",
+    "pos": "SF/SG",
+    "rank": 286,
+    "score": "ORL 104 \u2013 DET 119",
+    "sleeper_id": "2125",
+    "started": true,
+    "team": "DET",
+    "tier": "STRONG BUY",
+    "ts": 1798859134.4867988
+   },
+   {
+    "espn_id": "5107199",
+    "fp": 30.9,
+    "key_out": [
+     "Cade Cunningham",
+     "John Collins"
+    ],
+    "line": "25 pts, 2 reb, 3 ast, 5 3PM in 34 min",
+    "player": "Daniss Jenkins",
+    "pos": "PG/SG",
+    "rank": 261,
+    "score": "ORL 104 \u2013 DET 119",
+    "sleeper_id": "2776",
+    "started": true,
+    "team": "DET",
+    "tier": "STRONG BUY",
+    "ts": 1798859134.486804
+   },
+   {
+    "espn_id": "4873153",
+    "fp": 35.6,
+    "key_out": [
+     "Cooper Flagg",
+     "Kyrie Irving"
+    ],
+    "line": "8 pts, 8 reb, 4 ast, 3 stl in 28 min",
+    "player": "Morez Johnson Jr.",
+    "pos": "C/PF",
+    "rank": 161,
+    "score": "DAL 114 \u2013 HOU 104",
+    "sleeper_id": "4885",
+    "started": true,
+    "team": "DAL",
+    "tier": "STRONG BUY",
+    "ts": 1798862206.069252
+   },
+   {
+    "espn_id": "4432107",
+    "fp": 35.2,
+    "key_out": [
+     "Cooper Flagg",
+     "Kyrie Irving"
+    ],
+    "line": "20 pts, 1 reb, 0 ast, 5 stl in 28 min",
+    "player": "Marcus Sasser",
+    "pos": "PG",
+    "rank": 999,
+    "score": "DAL 114 \u2013 HOU 104",
+    "sleeper_id": "2567",
+    "started": false,
+    "team": "DAL",
+    "tier": "BUY",
+    "ts": 1798862206.0692587
+   },
+   {
+    "espn_id": "4701208",
+    "fp": 34.9,
+    "key_out": [
+     "Cooper Flagg",
+     "Kyrie Irving"
+    ],
+    "line": "8 pts, 12 reb, 1 ast, 3 stl in 27 min",
+    "player": "Moussa Cisse",
+    "pos": "C",
+    "rank": 401,
+    "score": "DAL 114 \u2013 HOU 104",
+    "sleeper_id": "4818",
+    "started": true,
+    "team": "DAL",
+    "tier": "STRONG BUY",
+    "ts": 1798862206.0692642
+   },
+   {
+    "espn_id": "5211175",
+    "fp": 32.4,
+    "key_out": [
+     "Cooper Flagg",
+     "Kyrie Irving"
+    ],
+    "line": "15 pts, 7 reb, 2 ast, 2 stl in 34 min",
+    "player": "Zaccharie Risacher",
+    "pos": "SF/SG",
+    "rank": 222,
+    "score": "DAL 114 \u2013 HOU 104",
+    "sleeper_id": "2737",
+    "started": true,
+    "team": "DAL",
+    "tier": "STRONG BUY",
+    "ts": 1798862206.0692677
+   }
+  ]
+ },
+ "digest": {
+  "last": "2027-01-02",
+  "snapshot": {
+   "ace bailey": {
+    "date": "2027-01-01T00:09Z",
+    "player": "Ace Bailey",
+    "rank": 130,
+    "status": "Out",
+    "team": "UTA"
+   },
+   "ajay mitchell": {
+    "date": "2026-12-19T19:23Z",
+    "player": "Ajay Mitchell",
+    "rank": 154,
+    "status": "Out",
+    "team": "OKC"
+   },
+   "anthony edwards": {
+    "date": "2026-12-24T19:06Z",
+    "player": "Anthony Edwards",
+    "rank": 6,
+    "status": "Out",
+    "team": "MIN"
+   },
+   "bradley beal": {
+    "date": "2026-10-15T01:03Z",
+    "player": "Bradley Beal",
+    "rank": 175,
+    "status": "Out",
+    "team": "LAC"
+   },
+   "brandin podziemski": {
+    "date": "2026-12-31T21:39Z",
+    "player": "Brandin Podziemski",
+    "rank": 127,
+    "status": "Out",
+    "team": "GSW"
+   },
+   "cade cunningham": {
+    "date": "2026-12-26T22:11Z",
+    "player": "Cade Cunningham",
+    "rank": 5,
+    "status": "Out",
+    "team": "DET"
+   },
+   "cason wallace": {
+    "date": "2026-10-31T01:16Z",
+    "player": "Cason Wallace",
+    "rank": 164,
+    "status": "Out",
+    "team": "OKC"
+   },
+   "chet holmgren": {
+    "date": "2026-12-30T23:29Z",
+    "player": "Chet Holmgren",
+    "rank": 29,
+    "status": "Out",
+    "team": "OKC"
+   },
+   "coby white": {
+    "date": "2026-12-29T19:29Z",
+    "player": "Coby White",
+    "rank": 81,
+    "status": "Out",
+    "team": "CHA"
+   },
+   "cooper flagg": {
+    "date": "2026-12-31T22:54Z",
+    "player": "Cooper Flagg",
+    "rank": 16,
+    "status": "Day-To-Day",
+    "team": "DAL"
+   },
+   "daniel gafford": {
+    "date": "2026-12-31T22:48Z",
+    "player": "Daniel Gafford",
+    "rank": 158,
+    "status": "Day-To-Day",
+    "team": "DAL"
+   },
+   "darius garland": {
+    "date": "2027-01-01T18:07Z",
+    "player": "Darius Garland",
+    "rank": 55,
+    "status": "Out",
+    "team": "LAC"
+   },
+   "darryn peterson": {
+    "date": "2026-12-26T20:06Z",
+    "player": "Darryn Peterson",
+    "rank": 42,
+    "status": "Out",
+    "team": "UTA"
+   },
+   "deaaron fox": {
+    "date": "2026-12-14T17:28Z",
+    "player": "De'Aaron Fox",
+    "rank": 52,
+    "status": "Out",
+    "team": "SAS"
+   },
+   "deandre hunter": {
+    "date": "2027-01-01T05:23Z",
+    "player": "De'Andre Hunter",
+    "rank": 174,
+    "status": "Day-To-Day",
+    "team": "SAC"
+   },
+   "deanthony melton": {
+    "date": "2026-12-30T00:37Z",
+    "player": "De'Anthony Melton",
+    "rank": 181,
+    "status": "Out",
+    "team": "GSW"
+   },
+   "dejounte murray": {
+    "date": "2027-01-01T05:25Z",
+    "player": "Dejounte Murray",
+    "rank": 113,
+    "status": "Day-To-Day",
+    "team": "PHX"
+   },
+   "dereck lively": {
+    "date": "2026-12-31T15:43Z",
+    "player": "Dereck Lively II",
+    "rank": 138,
+    "status": "Out",
+    "team": "DAL"
+   },
+   "dillon brooks": {
+    "date": "2026-12-30T23:21Z",
+    "player": "Dillon Brooks",
+    "rank": 144,
+    "status": "Out",
+    "team": "PHX"
+   },
+   "draymond green": {
+    "date": "2026-12-31T23:28Z",
+    "player": "Draymond Green",
+    "rank": 145,
+    "status": "Out",
+    "team": "WAS"
+   },
+   "franz wagner": {
+    "date": "2026-12-30T22:34Z",
+    "player": "Franz Wagner",
+    "rank": 34,
+    "status": "Out",
+    "team": "ORL"
+   },
+   "goga bitadze": {
+    "date": "2026-12-20T20:01Z",
+    "player": "Goga Bitadze",
+    "rank": 188,
+    "status": "Out",
+    "team": "ORL"
+   },
+   "herbert jones": {
+    "date": "2027-01-01T05:24Z",
+    "player": "Herbert Jones",
+    "rank": 178,
+    "status": "Day-To-Day",
+    "team": "NOP"
+   },
+   "immanuel quickley": {
+    "date": "2026-12-31T17:52Z",
+    "player": "Immanuel Quickley",
+    "rank": 82,
+    "status": "Day-To-Day",
+    "team": "TOR"
+   },
+   "jaime jaquez": {
+    "date": "2026-12-28T20:51Z",
+    "player": "Jaime Jaquez Jr.",
+    "rank": 128,
+    "status": "Out",
+    "team": "MIL"
+   },
+   "jakob poeltl": {
+    "date": "2026-12-31T21:19Z",
+    "player": "Jakob Poeltl",
+    "rank": 118,
+    "status": "Day-To-Day",
+    "team": "TOR"
+   },
+   "jalen johnson": {
+    "date": "2026-12-28T23:10Z",
+    "player": "Jalen Johnson",
+    "rank": 14,
+    "status": "Out",
+    "team": "ATL"
+   },
+   "jalen williams": {
+    "date": "2026-11-23T18:43Z",
+    "player": "Jalen Williams",
+    "rank": 23,
+    "status": "Out",
+    "team": "OKC"
+   },
+   "jarrett allen": {
+    "date": "2027-01-01T21:49Z",
+    "player": "Jarrett Allen",
+    "rank": 66,
+    "status": "Day-To-Day",
+    "team": "CLE"
+   },
+   "jayson tatum": {
+    "date": "2027-01-01T19:11Z",
+    "player": "Jayson Tatum",
+    "rank": 11,
+    "status": "Out",
+    "team": "BOS"
+   },
+   "jimmy butler": {
+    "date": "2026-12-11T01:02Z",
+    "player": "Jimmy Butler III",
+    "rank": 67,
+    "status": "Out",
+    "team": "GSW"
+   },
+   "john collins": {
+    "date": "2026-12-29T18:12Z",
+    "player": "John Collins",
+    "rank": 114,
+    "status": "Out",
+    "team": "DET"
+   },
+   "jonathan kuminga": {
+    "date": "2026-12-28T21:23Z",
+    "player": "Jonathan Kuminga",
+    "rank": 198,
+    "status": "Out",
+    "team": "MIN"
+   },
+   "josh giddey": {
+    "date": "2027-01-01T21:22Z",
+    "player": "Josh Giddey",
+    "rank": 38,
+    "status": "Day-To-Day",
+    "team": "CHI"
+   },
+   "justin champagnie": {
+    "date": "2026-10-28T18:38Z",
+    "player": "Justin Champagnie",
+    "rank": 199,
+    "status": "Out",
+    "team": "WAS"
+   },
+   "jusuf nurkic": {
+    "date": "2027-01-01T00:02Z",
+    "player": "Jusuf Nurkic",
+    "rank": 172,
+    "status": "Out",
+    "team": "UTA"
+   },
+   "kawhi leonard": {
+    "date": "2026-12-17T19:26Z",
+    "player": "Kawhi Leonard",
+    "rank": 43,
+    "status": "Out",
+    "team": "TOR"
+   },
+   "kon knueppel": {
+    "date": "2026-12-29T19:33Z",
+    "player": "Kon Knueppel",
+    "rank": 70,
+    "status": "Out",
+    "team": "CHA"
+   },
+   "kristaps porzingis": {
+    "date": "2026-12-31T23:06Z",
+    "player": "Kristaps Porzingis",
+    "rank": 88,
+    "status": "Out",
+    "team": "WAS"
+   },
+   "kyle kuzma": {
+    "date": "2027-01-01T19:05Z",
+    "player": "Kyle Kuzma",
+    "rank": 156,
+    "status": "Out",
+    "team": "MIL"
+   },
+   "kyrie irving": {
+    "date": "2026-12-31T18:28Z",
+    "player": "Kyrie Irving",
+    "rank": 110,
+    "status": "Out",
+    "team": "DAL"
+   },
+   "kyshawn george": {
+    "date": "2026-12-31T21:49Z",
+    "player": "Kyshawn George",
+    "rank": 106,
+    "status": "Out",
+    "team": "WAS"
+   },
+   "mark williams": {
+    "date": "2026-09-11T16:03Z",
+    "player": "Mark Williams",
+    "rank": 124,
+    "status": "Out",
+    "team": "PHX"
+   },
+   "michael porter": {
+    "date": "2027-01-01T05:24Z",
+    "player": "Michael Porter Jr.",
+    "rank": 63,
+    "status": "Day-To-Day",
+    "team": "NOP"
+   },
+   "mitchell robinson": {
+    "date": "2027-01-01T19:13Z",
+    "player": "Mitchell Robinson",
+    "rank": 192,
+    "status": "Out",
+    "team": "BOS"
+   },
+   "myles turner": {
+    "date": "2026-11-30T19:18Z",
+    "player": "Myles Turner",
+    "rank": 80,
+    "status": "Out",
+    "team": "MIL"
+   },
+   "og anunoby": {
+    "date": "2027-01-01T05:25Z",
+    "player": "OG Anunoby",
+    "rank": 59,
+    "status": "Day-To-Day",
+    "team": "NYK"
+   },
+   "paolo banchero": {
+    "date": "2026-12-28T19:21Z",
+    "player": "Paolo Banchero",
+    "rank": 28,
+    "status": "Out",
+    "team": "ORL"
+   },
+   "pj washington": {
+    "date": "2026-12-28T22:51Z",
+    "player": "P.J. Washington",
+    "rank": 125,
+    "status": "Out",
+    "team": "DAL"
+   },
+   "rui hachimura": {
+    "date": "2026-12-30T20:30Z",
+    "player": "Rui Hachimura",
+    "rank": 173,
+    "status": "Out",
+    "team": "DEN"
+   },
+   "ryan rollins": {
+    "date": "2027-01-01T19:08Z",
+    "player": "Ryan Rollins",
+    "rank": 133,
+    "status": "Day-To-Day",
+    "team": "MIL"
+   },
+   "scottie barnes": {
+    "date": "2026-12-28T19:09Z",
+    "player": "Scottie Barnes",
+    "rank": 13,
+    "status": "Out",
+    "team": "TOR"
+   },
+   "shaedon sharpe": {
+    "date": "2026-08-24T20:23Z",
+    "player": "Shaedon Sharpe",
+    "rank": 99,
+    "status": "Out",
+    "team": "POR"
+   },
+   "stephen curry": {
+    "date": "2026-12-31T05:43Z",
+    "player": "Stephen Curry",
+    "rank": 24,
+    "status": "Day-To-Day",
+    "team": "GSW"
+   },
+   "stephon castle": {
+    "date": "2027-01-01T17:23Z",
+    "player": "Stephon Castle",
+    "rank": 64,
+    "status": "Out",
+    "team": "SAS"
+   },
+   "tari eason": {
+    "date": "2026-12-31T22:58Z",
+    "player": "Tari Eason",
+    "rank": 111,
+    "status": "Day-To-Day",
+    "team": "HOU"
+   },
+   "ty jerome": {
+    "date": "2026-12-10T19:22Z",
+    "player": "Ty Jerome",
+    "rank": 176,
+    "status": "Out",
+    "team": "MEM"
+   },
+   "tyrese haliburton": {
+    "date": "2026-12-19T00:26Z",
+    "player": "Tyrese Haliburton",
+    "rank": 17,
+    "status": "Out",
+    "team": "IND"
+   },
+   "vj edgecombe": {
+    "date": "2026-12-31T23:08Z",
+    "player": "VJ Edgecombe",
+    "rank": 78,
+    "status": "Day-To-Day",
+    "team": "PHI"
+   },
+   "walker kessler": {
+    "date": "2026-12-31T23:10Z",
+    "player": "Walker Kessler",
+    "rank": 58,
+    "status": "Out",
+    "team": "LAL"
+   },
+   "zion williamson": {
+    "date": "2027-01-01T05:24Z",
+    "player": "Zion Williamson",
+    "rank": 50,
+    "status": "Day-To-Day",
+    "team": "NOP"
+   }
+  }
+ },
+ "espn": {
+  "_seeded": true,
+  "missing": {},
+  "players": {
+   "2528210": {
+    "player": "Tim Hardaway Jr.",
+    "status": "Day-To-Day",
+    "team": "Miami Heat",
+    "url": "https://www.espn.com/nba/player/_/id/2528210/tim-hardaway-jr"
+   },
+   "2528426": {
+    "player": "Jordan Clarkson",
+    "status": "Out",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson"
+   },
+   "2581018": {
+    "player": "Kentavious Caldwell-Pope",
+    "status": "Day-To-Day",
+    "team": "Philadelphia 76ers",
+    "url": "https://www.espn.com/nba/player/_/id/2581018/kentavious-caldwell-pope"
+   },
+   "2990962": {
+    "player": "Taurean Prince",
+    "status": "Out",
+    "team": "Detroit Pistons",
+    "url": "https://www.espn.com/nba/player/_/id/2990962/taurean-prince"
+   },
+   "2990992": {
+    "player": "Marcus Smart",
+    "status": "Day-To-Day",
+    "team": "Houston Rockets",
+    "url": "https://www.espn.com/nba/player/_/id/2990992/marcus-smart"
+   },
+   "2991139": {
+    "player": "Kris Dunn",
+    "status": "Suspension",
+    "team": "Denver Nuggets",
+    "url": "https://www.espn.com/nba/player/_/id/2991139/kris-dunn"
+   },
+   "3102530": {
+    "player": "Jusuf Nurkic",
+    "status": "Out",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/3102530/jusuf-nurkic"
+   },
+   "3102531": {
+    "player": "Kristaps Porzingis",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis"
+   },
+   "3133628": {
+    "player": "Myles Turner",
+    "status": "Out",
+    "team": "Milwaukee Bucks",
+    "url": "https://www.espn.com/nba/player/_/id/3133628/myles-turner"
+   },
+   "3134903": {
+    "player": "Gary Payton II",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "url": "https://www.espn.com/nba/player/_/id/3134903/gary-payton-ii"
+   },
+   "3134907": {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "team": "Milwaukee Bucks",
+    "url": "https://www.espn.com/nba/player/_/id/3134907/kyle-kuzma"
+   },
+   "3134908": {
+    "player": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "team": "Toronto Raptors",
+    "url": "https://www.espn.com/nba/player/_/id/3134908/jakob-poeltl"
+   },
+   "3137259": {
+    "player": "Gabe Vincent",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "url": "https://www.espn.com/nba/player/_/id/3137259/gabe-vincent"
+   },
+   "3138160": {
+    "player": "Caleb Martin",
+    "status": "Day-To-Day",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/3138160/caleb-martin"
+   },
+   "3146557": {
+    "player": "Jock Landale",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/3146557/jock-landale"
+   },
+   "3155526": {
+    "player": "Dillon Brooks",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "url": "https://www.espn.com/nba/player/_/id/3155526/dillon-brooks"
+   },
+   "3907387": {
+    "player": "Ben Simmons",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "url": "https://www.espn.com/nba/player/_/id/3907387/ben-simmons"
+   },
+   "3908845": {
+    "player": "John Collins",
+    "status": "Out",
+    "team": "Detroit Pistons",
+    "url": "https://www.espn.com/nba/player/_/id/3908845/john-collins"
+   },
+   "3914044": {
+    "player": "Landry Shamet",
+    "status": "Day-To-Day",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/3914044/landry-shamet"
+   },
+   "3934719": {
+    "player": "OG Anunoby",
+    "status": "Day-To-Day",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/3934719/og-anunoby"
+   },
+   "3936099": {
+    "player": "Derrick Jones Jr.",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "url": "https://www.espn.com/nba/player/_/id/3936099/derrick-jones-jr"
+   },
+   "3975": {
+    "player": "Stephen Curry",
+    "status": "Day-To-Day",
+    "team": "Golden State Warriors",
+    "url": "https://www.espn.com/nba/player/_/id/3975/stephen-curry"
+   },
+   "4065648": {
+    "player": "Jayson Tatum",
+    "status": "Day-To-Day",
+    "team": "Boston Celtics",
+    "url": "https://www.espn.com/nba/player/_/id/4065648/jayson-tatum"
+   },
+   "4065654": {
+    "player": "Jonathan Isaac",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/4065654/jonathan-isaac"
+   },
+   "4065732": {
+    "player": "De'Andre Hunter",
+    "status": "Day-To-Day",
+    "team": "Sacramento Kings",
+    "url": "https://www.espn.com/nba/player/_/id/4065732/deandre-hunter"
+   },
+   "4065733": {
+    "player": "Ty Jerome",
+    "status": "Out",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/4065733/ty-jerome"
+   },
+   "4066259": {
+    "player": "De'Aaron Fox",
+    "status": "Out",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/4066259/deaaron-fox"
+   },
+   "4066328": {
+    "player": "Jarrett Allen",
+    "status": "Day-To-Day",
+    "team": "Cleveland Cavaliers",
+    "url": "https://www.espn.com/nba/player/_/id/4066328/jarrett-allen"
+   },
+   "4066436": {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "url": "https://www.espn.com/nba/player/_/id/4066436/deanthony-melton"
+   },
+   "4066648": {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "url": "https://www.espn.com/nba/player/_/id/4066648/rui-hachimura"
+   },
+   "4251": {
+    "player": "Paul George",
+    "status": "Day-To-Day",
+    "team": "Boston Celtics",
+    "url": "https://www.espn.com/nba/player/_/id/4251/paul-george"
+   },
+   "4277813": {
+    "player": "Herbert Jones",
+    "status": "Day-To-Day",
+    "team": "New Orleans Pelicans",
+    "url": "https://www.espn.com/nba/player/_/id/4277813/herbert-jones"
+   },
+   "4278049": {
+    "player": "Daniel Gafford",
+    "status": "Day-To-Day",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/4278049/daniel-gafford"
+   },
+   "4278078": {
+    "player": "P.J. Washington",
+    "status": "Out",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/4278078/pj-washington"
+   },
+   "4278104": {
+    "player": "Michael Porter Jr.",
+    "status": "Day-To-Day",
+    "team": "New Orleans Pelicans",
+    "url": "https://www.espn.com/nba/player/_/id/4278104/michael-porter-jr"
+   },
+   "4278562": {
+    "player": "Paul Reed",
+    "status": "Day-To-Day",
+    "team": "Detroit Pistons",
+    "url": "https://www.espn.com/nba/player/_/id/4278562/paul-reed"
+   },
+   "4279888": {
+    "player": "Ja Morant",
+    "status": "Day-To-Day",
+    "team": "Portland Trail Blazers",
+    "url": "https://www.espn.com/nba/player/_/id/4279888/ja-morant"
+   },
+   "4348700": {
+    "player": "Goga Bitadze",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/4348700/goga-bitadze"
+   },
+   "4351852": {
+    "player": "Mitchell Robinson",
+    "status": "Day-To-Day",
+    "team": "Boston Celtics",
+    "url": "https://www.espn.com/nba/player/_/id/4351852/mitchell-robinson"
+   },
+   "4395628": {
+    "player": "Zion Williamson",
+    "status": "Day-To-Day",
+    "team": "New Orleans Pelicans",
+    "url": "https://www.espn.com/nba/player/_/id/4395628/zion-williamson"
+   },
+   "4395650": {
+    "player": "Leaky Black",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "url": "https://www.espn.com/nba/player/_/id/4395650/leaky-black"
+   },
+   "4395651": {
+    "player": "Coby White",
+    "status": "Out",
+    "team": "Charlotte Hornets",
+    "url": "https://www.espn.com/nba/player/_/id/4395651/coby-white"
+   },
+   "4395723": {
+    "player": "Keldon Johnson",
+    "status": "Out",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/4395723/keldon-johnson"
+   },
+   "4396818": {
+    "player": "Jordan Miller",
+    "status": "Out",
+    "team": "LA Clippers",
+    "url": "https://www.espn.com/nba/player/_/id/4396818/jordan-miller"
+   },
+   "4396907": {
+    "player": "Darius Garland",
+    "status": "Out",
+    "team": "LA Clippers",
+    "url": "https://www.espn.com/nba/player/_/id/4396907/darius-garland"
+   },
+   "4396993": {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "url": "https://www.espn.com/nba/player/_/id/4396993/tyrese-haliburton"
+   },
+   "4397077": {
+    "player": "Jaxson Hayes",
+    "status": "Day-To-Day",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+   },
+   "4397136": {
+    "player": "Saddiq Bey",
+    "status": "Day-To-Day",
+    "team": "New Orleans Pelicans",
+    "url": "https://www.espn.com/nba/player/_/id/4397136/saddiq-bey"
+   },
+   "4397183": {
+    "player": "Aaron Wiggins",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/4397183/aaron-wiggins"
+   },
+   "4397189": {
+    "player": "Jalen Smith",
+    "status": "Out",
+    "team": "Chicago Bulls",
+    "url": "https://www.espn.com/nba/player/_/id/4397189/jalen-smith"
+   },
+   "4398390": {
+    "player": "Jalen Pickett",
+    "status": "Day-To-Day",
+    "team": "LA Clippers",
+    "url": "https://www.espn.com/nba/player/_/id/4398390/jalen-pickett"
+   },
+   "4431684": {
+    "player": "Trayce Jackson-Davis",
+    "status": "Out",
+    "team": "Toronto Raptors",
+    "url": "https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis"
+   },
+   "4431823": {
+    "player": "Miles McBride",
+    "status": "Out",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/4431823/miles-mcbride"
+   },
+   "4432166": {
+    "player": "Cade Cunningham",
+    "status": "Out",
+    "team": "Detroit Pistons",
+    "url": "https://www.espn.com/nba/player/_/id/4432166/cade-cunningham"
+   },
+   "4432171": {
+    "player": "Moses Moody",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/4432171/moses-moody"
+   },
+   "4432247": {
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/4432247/jaylen-clark"
+   },
+   "4432573": {
+    "player": "Paolo Banchero",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/4432573/paolo-banchero"
+   },
+   "4432811": {
+    "player": "Josh Green",
+    "status": "Out",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/4432811/josh-green"
+   },
+   "4432847": {
+    "player": "Terrence Shannon Jr.",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/4432847/terrence-shannon-jr"
+   },
+   "4432848": {
+    "player": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "team": "Milwaukee Bucks",
+    "url": "https://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr"
+   },
+   "4432907": {
+    "player": "Justin Champagnie",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/4432907/justin-champagnie"
+   },
+   "4433076": {
+    "player": "Ben Sheppard",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "url": "https://www.espn.com/nba/player/_/id/4433076/ben-sheppard"
+   },
+   "4433134": {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "team": "Toronto Raptors",
+    "url": "https://www.espn.com/nba/player/_/id/4433134/scottie-barnes"
+   },
+   "4433136": {
+    "player": "Walker Kessler",
+    "status": "Day-To-Day",
+    "team": "Los Angeles Lakers",
+    "url": "https://www.espn.com/nba/player/_/id/4433136/walker-kessler"
+   },
+   "4433188": {
+    "player": "Devin Carter",
+    "status": "Day-To-Day",
+    "team": "Boston Celtics",
+    "url": "https://www.espn.com/nba/player/_/id/4433188/devin-carter"
+   },
+   "4433247": {
+    "player": "Jonathan Kuminga",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/4433247/jonathan-kuminga"
+   },
+   "4433255": {
+    "player": "Chet Holmgren",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "url": "https://www.espn.com/nba/player/_/id/4433255/chet-holmgren"
+   },
+   "4433618": {
+    "player": "Harrison Ingram",
+    "status": "Day-To-Day",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/4433618/harrison-ingram"
+   },
+   "4566434": {
+    "player": "Franz Wagner",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/4566434/franz-wagner"
+   },
+   "4578893": {
+    "player": "Vit Krejci",
+    "status": "Out",
+    "team": "Portland Trail Blazers",
+    "url": "https://www.espn.com/nba/player/_/id/4578893/vit-krejci"
+   },
+   "4590360": {
+    "player": "Chucky Hepburn",
+    "status": "Day-To-Day",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/4590360/chucky-hepburn"
+   },
+   "4591725": {
+    "player": "Ryan Rollins",
+    "status": "Out",
+    "team": "Milwaukee Bucks",
+    "url": "https://www.espn.com/nba/player/_/id/4591725/ryan-rollins"
+   },
+   "4592427": {
+    "player": "Spencer Jones",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "url": "https://www.espn.com/nba/player/_/id/4592427/spencer-jones"
+   },
+   "4592479": {
+    "player": "Julian Champagnie",
+    "status": "Day-To-Day",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/4592479/julian-champagnie"
+   },
+   "4592492": {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/4592492/bones-hyland"
+   },
+   "4592829": {
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "url": "https://www.espn.com/nba/player/_/id/4592829/quenton-jackson"
+   },
+   "4593016": {
+    "player": "Quinten Post",
+    "status": "Out",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/4593016/quinten-post"
+   },
+   "4593803": {
+    "player": "Jalen Williams",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "url": "https://www.espn.com/nba/player/_/id/4593803/jalen-williams"
+   },
+   "4594268": {
+    "player": "Anthony Edwards",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/4594268/anthony-edwards"
+   },
+   "4594326": {
+    "player": "Kris Murray",
+    "status": "Day-To-Day",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/4594326/kris-murray"
+   },
+   "4596528": {
+    "player": "Lawson Lovering",
+    "status": "Day-To-Day",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/4596528/lawson-lovering"
+   },
+   "4601025": {
+    "player": "Pelle Larsson",
+    "status": "Day-To-Day",
+    "team": "Miami Heat",
+    "url": "https://www.espn.com/nba/player/_/id/4601025/pelle-larsson"
+   },
+   "4606840": {
+    "player": "Jamir Watkins",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/4606840/jamir-watkins"
+   },
+   "4683688": {
+    "player": "Dereck Lively II",
+    "status": "Out",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii"
+   },
+   "4683692": {
+    "player": "Cason Wallace",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "url": "https://www.espn.com/nba/player/_/id/4683692/cason-wallace"
+   },
+   "4683747": {
+    "player": "Jaylon Tyson",
+    "status": "Out",
+    "team": "Cleveland Cavaliers",
+    "url": "https://www.espn.com/nba/player/_/id/4683747/jaylon-tyson"
+   },
+   "4701230": {
+    "player": "Jalen Johnson",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/4701230/jalen-johnson"
+   },
+   "4701232": {
+    "player": "Mark Williams",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "url": "https://www.espn.com/nba/player/_/id/4701232/mark-williams"
+   },
+   "4702972": {
+    "player": "Chris Manon",
+    "status": "Day-To-Day",
+    "team": "Los Angeles Lakers",
+    "url": "https://www.espn.com/nba/player/_/id/4702972/chris-manon"
+   },
+   "4706557": {
+    "player": "Chris Youngblood",
+    "status": "Day-To-Day",
+    "team": "Portland Trail Blazers",
+    "url": "https://www.espn.com/nba/player/_/id/4706557/chris-youngblood"
+   },
+   "4709138": {
+    "player": "Brandin Podziemski",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "url": "https://www.espn.com/nba/player/_/id/4709138/brandin-podziemski"
+   },
+   "4712863": {
+    "player": "Mouhamed Gueye",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye"
+   },
+   "4838721": {
+    "player": "Tyler Nickel",
+    "status": "Day-To-Day",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/4838721/tyler-nickel"
+   },
+   "4845367": {
+    "player": "Stephon Castle",
+    "status": "Day-To-Day",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/4845367/stephon-castle"
+   },
+   "4871141": {
+    "player": "Ariel Hukporti",
+    "status": "Out",
+    "team": "Philadelphia 76ers",
+    "url": "https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti"
+   },
+   "4871145": {
+    "player": "Josh Giddey",
+    "status": "Day-To-Day",
+    "team": "Chicago Bulls",
+    "url": "https://www.espn.com/nba/player/_/id/4871145/josh-giddey"
+   },
+   "4873138": {
+    "player": "Ace Bailey",
+    "status": "Day-To-Day",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+   },
+   "4873201": {
+    "player": "Asa Newell",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/4873201/asa-newell"
+   },
+   "4900671": {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "url": "https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell"
+   },
+   "4914336": {
+    "player": "Shaedon Sharpe",
+    "status": "Out",
+    "team": "Portland Trail Blazers",
+    "url": "https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe"
+   },
+   "5037878": {
+    "player": "Ugonna Onyenso",
+    "status": "Day-To-Day",
+    "team": "Detroit Pistons",
+    "url": "https://www.espn.com/nba/player/_/id/5037878/ugonna-onyenso"
+   },
+   "5041939": {
+    "player": "Cooper Flagg",
+    "status": "Day-To-Day",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/5041939/cooper-flagg"
+   },
+   "5041953": {
+    "player": "Koa Peat",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "url": "https://www.espn.com/nba/player/_/id/5041953/koa-peat"
+   },
+   "5041955": {
+    "player": "Darryn Peterson",
+    "status": "Out",
+    "team": "Utah Jazz",
+    "url": "https://www.espn.com/nba/player/_/id/5041955/darryn-peterson"
+   },
+   "5061575": {
+    "player": "Kon Knueppel",
+    "status": "Out",
+    "team": "Charlotte Hornets",
+    "url": "https://www.espn.com/nba/player/_/id/5061575/kon-knueppel"
+   },
+   "5061603": {
+    "player": "Thomas Sorber",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "url": "https://www.espn.com/nba/player/_/id/5061603/thomas-sorber"
+   },
+   "5075626": {
+    "player": "Baba Miller",
+    "status": "Day-To-Day",
+    "team": "LA Clippers",
+    "url": "https://www.espn.com/nba/player/_/id/5075626/baba-miller"
+   },
+   "5101845": {
+    "player": "Jayden Quaintance",
+    "status": "Out",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/5101845/jayden-quaintance"
+   },
+   "5105337": {
+    "player": "Maliq Brown",
+    "status": "Day-To-Day",
+    "team": "San Antonio Spurs",
+    "url": "https://www.espn.com/nba/player/_/id/5105337/maliq-brown"
+   },
+   "5105462": {
+    "player": "Richie Saunders",
+    "status": "Out",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/5105462/richie-saunders"
+   },
+   "5105550": {
+    "player": "GG Jackson",
+    "status": "Out",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/5105550/gg-jackson"
+   },
+   "5105553": {
+    "player": "Julian Phillips",
+    "status": "Day-To-Day",
+    "team": "Houston Rockets",
+    "url": "https://www.espn.com/nba/player/_/id/5105553/julian-phillips"
+   },
+   "5105555": {
+    "player": "Tobe Awaka",
+    "status": "Day-To-Day",
+    "team": "Chicago Bulls",
+    "url": "https://www.espn.com/nba/player/_/id/5105555/tobe-awaka"
+   },
+   "5105571": {
+    "player": "Henri Veesaar",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "url": "https://www.espn.com/nba/player/_/id/5105571/henri-veesaar"
+   },
+   "5105806": {
+    "player": "Jett Howard",
+    "status": "Out",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/5105806/jett-howard"
+   },
+   "5106040": {
+    "player": "Tobi Lawal",
+    "status": "Out",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/5106040/tobi-lawal"
+   },
+   "5106261": {
+    "player": "Ernest Udeh Jr.",
+    "status": "Day-To-Day",
+    "team": "Cleveland Cavaliers",
+    "url": "https://www.espn.com/nba/player/_/id/5106261/ernest-udeh-jr"
+   },
+   "5106268": {
+    "player": "Nae'Qwan Tomlin",
+    "status": "Out",
+    "team": "Cleveland Cavaliers",
+    "url": "https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin"
+   },
+   "5107251": {
+    "player": "Izaiyah Nelson",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson"
+   },
+   "5124612": {
+    "player": "VJ Edgecombe",
+    "status": "Day-To-Day",
+    "team": "Philadelphia 76ers",
+    "url": "https://www.espn.com/nba/player/_/id/5124612/vj-edgecombe"
+   },
+   "5144126": {
+    "player": "Will Riley",
+    "status": "Day-To-Day",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/5144126/will-riley"
+   },
+   "5174563": {
+    "player": "Kyshawn George",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/5174563/kyshawn-george"
+   },
+   "5214637": {
+    "player": "Noah Penda",
+    "status": "Out",
+    "team": "Orlando Magic",
+    "url": "https://www.espn.com/nba/player/_/id/5214637/noah-penda"
+   },
+   "5231919": {
+    "player": "Karim Lopez",
+    "status": "Out",
+    "team": "Memphis Grizzlies",
+    "url": "https://www.espn.com/nba/player/_/id/5231919/karim-lopez"
+   },
+   "5279130": {
+    "player": "Nolan Traore",
+    "status": "Out",
+    "team": "Brooklyn Nets",
+    "url": "https://www.espn.com/nba/player/_/id/5279130/nolan-traore"
+   },
+   "5279133": {
+    "player": "Joan Beringer",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "url": "https://www.espn.com/nba/player/_/id/5279133/joan-beringer"
+   },
+   "5289900": {
+    "player": "Mohamed Diawara",
+    "status": "Out",
+    "team": "New York Knicks",
+    "url": "https://www.espn.com/nba/player/_/id/5289900/mohamed-diawara"
+   },
+   "6430": {
+    "player": "Jimmy Butler III",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "url": "https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii"
+   },
+   "6442": {
+    "player": "Kyrie Irving",
+    "status": "Out",
+    "team": "Dallas Mavericks",
+    "url": "https://www.espn.com/nba/player/_/id/6442/kyrie-irving"
+   },
+   "6450": {
+    "player": "Kawhi Leonard",
+    "status": "Out",
+    "team": "Toronto Raptors",
+    "url": "https://www.espn.com/nba/player/_/id/6450/kawhi-leonard"
+   },
+   "6580": {
+    "player": "Bradley Beal",
+    "status": "Out",
+    "team": "LA Clippers",
+    "url": "https://www.espn.com/nba/player/_/id/6580/bradley-beal"
+   },
+   "6589": {
+    "player": "Draymond Green",
+    "status": "Out",
+    "team": "Washington Wizards",
+    "url": "https://www.espn.com/nba/player/_/id/6589/draymond-green"
+   }
+  },
+  "v": 2
+ },
+ "nba_report": {
+  "_seeded": true,
+  "last_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_08_00AM.pdf",
+  "status": {
+   "AJ Dybantsa": "Available",
+   "Aaron Gordon": "Out",
+   "Aaron Nesmith": "Out",
+   "Aaron Wiggins": "Out",
+   "Ace Bailey": "Out",
+   "Aday Mara": "Out",
+   "Adem Bona": "Available",
+   "Adou Thiero": "Available",
+   "Ajay Mitchell": "Out",
+   "Al Horford": "Out",
+   "Alex Caruso": "Out",
+   "Alex Morales": "Out",
+   "Alex Sarr": "Available",
+   "Alijah Martin": "Available",
+   "Allen Graves": "Available",
+   "Alperen Sengun": "Available",
+   "Alpha Diallo": "Available",
+   "Amari Williams": "Out",
+   "Amen Thompson": "Available",
+   "Andre Drummond": "Available",
+   "Andrew Nembhard": "Available",
+   "Andrew Wiggins": "Available",
+   "Anfernee Simons": "Available",
+   "Anthony Black": "Available",
+   "Anthony Davis": "Available",
+   "Anthony Edwards": "Out",
+   "Anthony Gill": "Out",
+   "Ariel Hukporti": "Out",
+   "Asa Newell": "Out",
+   "Ausar Thompson": "Available",
+   "Austin Reaves": "Available",
+   "Baba Miller": "Out",
+   "Bam Adebayo": "Available",
+   "Baylor Scheierman": "Out",
+   "Ben Sheppard": "Out",
+   "Ben Simmons": "Out",
+   "Bennedict Mathurin": "Available",
+   "Bilal Coulibaly": "Out",
+   "Blake Hinson": "Out",
+   "Bogoljub Markovic": "Out",
+   "Bones Hyland": "Out",
+   "Braden Smith": "Available",
+   "Bradley Beal": "Out",
+   "Branden Carlson": "Available",
+   "Brandin Podziemski": "Out",
+   "Brandon Ingram": "Out",
+   "Brandon Miller": "Available",
+   "Brandon Williams": "Available",
+   "Bronny James": "Out",
+   "Bruce Thornton": "Out",
+   "Bryce McGowens": "Available",
+   "Bub Carrington": "Available",
+   "CJ McCollum": "Available",
+   "Cade Cunningham": "Out",
+   "Caleb Martin": "Out",
+   "Caleb Wilson": "Available",
+   "Cam Christie": "Out",
+   "Cameron Boozer": "Available",
+   "Cameron Carr": "Available",
+   "Cameron Johnson": "Available",
+   "Caris LeVert": "Available",
+   "Cason Wallace": "Out",
+   "Cedric Coward": "Available",
+   "Charles Bassey": "Available",
+   "Chet Holmgren": "Out",
+   "Chris Youngblood": "Available",
+   "Christian Anderson": "Available",
+   "Christian Braun": "Questionable",
+   "Christopher Cenac Jr.": "Available",
+   "Clint Capela": "Out",
+   "Coby White": "Out",
+   "Collin Gillespie": "Available",
+   "Collin Murray-Boyles": "Available",
+   "Collin Sexton": "Available",
+   "Cooper Flagg": "Out",
+   "Corey Kispert": "Available",
+   "Craig Porter Jr.": "Available",
+   "Daeqwon Plowden": "Available",
+   "Dailyn Swain": "Available",
+   "Damian Lillard": "Available",
+   "Daniel Gafford": "Out",
+   "Darius Garland": "Out",
+   "Darryn Peterson": "Out",
+   "Davion Mitchell": "Available",
+   "Day'Ron Sharpe": "Available",
+   "De'Aaron Fox": "Out",
+   "De'Andre Hunter": "Questionable",
+   "De'Anthony Melton": "Out",
+   "DeAndre Jordan": "Available",
+   "DeMar DeRozan": "Out",
+   "Dean Wade": "Available",
+   "Deandre Ayton": "Available",
+   "Dejounte Murray": "Out",
+   "Deni Avdija": "Available",
+   "Dennis Schroder": "Out",
+   "Dereck Lively II": "Out",
+   "Derrick Jones Jr.": "Out",
+   "Derrick White": "Out",
+   "Desmond Bane": "Out",
+   "Devin Carter": "Out",
+   "Devin Vassell": "Out",
+   "Dillon Brooks": "Out",
+   "Dillon Mitchell": "Available",
+   "Domantas Sabonis": "Available",
+   "Dominick Barlow": "Available",
+   "Donovan Clingan": "Available",
+   "Donovan Mitchell": "Out",
+   "Donte DiVincenzo": "Out",
+   "Draymond Green": "Out",
+   "Dru Smith": "Available",
+   "Duncan Robinson": "Available",
+   "Dylan Cardwell": "Out",
+   "Dylan Harper": "Available",
+   "Ebuka Okorie": "Available",
+   "Egor Demin": "Available",
+   "Elijah Harkless": "Available",
+   "Ernest Udeh Jr.": "Available",
+   "Evan Mobley": "Available",
+   "Felix Okpara": "Available",
+   "Franz Wagner": "Out",
+   "Fred VanVleet": "Out",
+   "GG Jackson": "Out",
+   "Gabe Vincent": "Out",
+   "Gary Payton II": "Out",
+   "Gary Trent Jr.": "Available",
+   "Giannis Antetokounmpo": "Available",
+   "Goga Bitadze": "Out",
+   "Grant Nelson": "Out",
+   "Grant Williams": "Out",
+   "Grayson Allen": "Out",
+   "Gui Santos": "Available",
+   "Hannes Steinbach": "Available",
+   "Hansen Yang": "Available",
+   "Henri Veesaar": "Out",
+   "Herbert Jones": "Questionable",
+   "Immanuel Quickley": "Available",
+   "Isaac Jones": "Out",
+   "Isaac Okoro": "Available",
+   "Isaiah Crawford": "Available",
+   "Isaiah Evans": "Available",
+   "Isaiah Hartenstein": "Out",
+   "Isaiah Jackson": "Available",
+   "Isaiah Joe": "Available",
+   "Isaiah Stewart": "Available",
+   "Ivica Zubac": "Available",
+   "Izaiyah Nelson": "Out",
+   "Ja Morant": "Questionable",
+   "Ja'Kobe Walter": "Available",
+   "Jabari Smith Jr.": "Available",
+   "Jabari Walker": "Out",
+   "Jaden Bradley": "Available",
+   "Jaden McDaniels": "Out",
+   "Jaime Jaquez Jr.": "Out",
+   "Jake LaRavia": "Out",
+   "Jakob Poeltl": "Out",
+   "Jalen Brunson": "Available",
+   "Jalen Duren": "Available",
+   "Jalen Green": "Out",
+   "Jalen Johnson": "Out",
+   "Jalen Slawson": "Available",
+   "Jalen Smith": "Out",
+   "Jalen Suggs": "Available",
+   "Jalen Williams": "Out",
+   "Jalen Wilson": "Available",
+   "Jamal Cain": "Available",
+   "Jamal Murray": "Out",
+   "Jamal Shead": "Available",
+   "James Harden": "Available",
+   "Jamir Watkins": "Out",
+   "Jamison Battle": "Available",
+   "Jarace Walker": "Available",
+   "Jaren Jackson Jr.": "Available",
+   "Jaron Pierre Jr.": "Available",
+   "Jarrett Allen": "Questionable",
+   "Jase Richardson": "Available",
+   "Javon Small": "Out",
+   "Javonte Green": "Available",
+   "Jaxson Hayes": "Out",
+   "Jayden Quaintance": "Out",
+   "Jaylen Brown": "Out",
+   "Jaylen Clark": "Out",
+   "Jaylen Wells": "Available",
+   "Jaylin Sellers": "Available",
+   "Jaylin Williams": "Out",
+   "Jaylon Tyson": "Questionable",
+   "Jayson Tatum": "Out",
+   "Jerami Grant": "Out",
+   "Jett Howard": "Out",
+   "Jimmy Butler III": "Out",
+   "Joan Beringer": "Out",
+   "Jock Landale": "Out",
+   "Joel Embiid": "Out",
+   "John Collins": "Out",
+   "John Tonje": "Available",
+   "Johnny Furphy": "Out",
+   "Jonas Aidoo": "Available",
+   "Jonathan Isaac": "Out",
+   "Jonathan Kuminga": "Out",
+   "Jonathan Mogbo": "Available",
+   "Jordan Clarkson": "Out",
+   "Jordan Goodwin": "Out",
+   "Jordan Hawkins": "Available",
+   "Jordan McLaughlin": "Available",
+   "Jordan Miller": "Out",
+   "Jordan Poole": "Available",
+   "Jose Alvarado": "Available",
+   "Josh Giddey": "Questionable",
+   "Josh Green": "Out",
+   "Josh Hart": "Probable",
+   "Jrue Holiday": "Available",
+   "Julian Champagnie": "Out",
+   "Julian Phillips": "Available",
+   "Julian Strawther": "Out",
+   "Justin Champagnie": "Out",
+   "Justin Edwards": "Available",
+   "Jusuf Nurkic": "Out",
+   "Kam Jones": "Available",
+   "Karim Lopez": "Out",
+   "Karim L\u00f3pez": "Out",
+   "Karl-Anthony Towns": "Out",
+   "Karlo Matkovic": "Available",
+   "Kasparas Jakucionis": "Available",
+   "Kawhi Leonard": "Out",
+   "Keaton Wagler": "Available",
+   "Keegan Murray": "Available",
+   "Kel'el Ware": "Available",
+   "Keldon Johnson": "Out",
+   "Kelly Oubre Jr.": "Available",
+   "Kentavious Caldwell-Pope": "Out",
+   "Keshon Gilbert": "Out",
+   "Kevin Durant": "Out",
+   "Kevin Huerter": "Available",
+   "Kevin McCullar Jr.": "Available",
+   "Kevin Porter Jr.": "Available",
+   "Keyonte George": "Available",
+   "Khalifa Diop": "Available",
+   "Khaman Maluach": "Available",
+   "Kingston Flemings": "Available",
+   "Klay Thompson": "Available",
+   "Koa Peat": "Out",
+   "Kobe Brown": "Available",
+   "Kon Knueppel": "Out",
+   "Kris Dunn": "Out",
+   "Kris Murray": "Out",
+   "Kristaps Porzingis": "Out",
+   "Kylan Boswell": "Out",
+   "Kyle Anderson": "Available",
+   "Kyle Kuzma": "Out",
+   "Kyrie Irving": "Out",
+   "Kyshawn George": "Out",
+   "LJ Cryer": "Available",
+   "LaMelo Ball": "Available",
+   "Labaron Philon Jr.": "Available",
+   "Landry Shamet": "Doubtful",
+   "Larry Nance Jr.": "Available",
+   "Lauri Markkanen": "Available",
+   "LeBron James": "Out",
+   "Leaky Black": "Out",
+   "Leonard Miller": "Available",
+   "Luguentz Dort": "Available",
+   "Luka Doncic": "Available",
+   "Luke Kennard": "Available",
+   "Luke Kornet": "Out",
+   "Malachi Smith": "Available",
+   "Malik Dia": "Available",
+   "Malik Monk": "Available",
+   "Maliq Brown": "Out",
+   "Marcus Sasser": "Out",
+   "Marcus Smart": "Out",
+   "Mark Williams": "Out",
+   "Matisse Thybulle": "Available",
+   "Max Christie": "Available",
+   "Max Strus": "Out",
+   "Maxime Raynaud": "Out",
+   "Meleek Thomas": "Available",
+   "Micah Peavy": "Available",
+   "Micah Potter": "Available",
+   "Michael Porter Jr.": "Questionable",
+   "Mikel Brown Jr.": "Out",
+   "Miles Bridges": "Available",
+   "Miles McBride": "Out",
+   "Mitchell Robinson": "Out",
+   "Mo Bamba": "Available",
+   "Mohamed Diawara": "Out",
+   "Morez Johnson Jr.": "Available",
+   "Moritz Wagner": "Available",
+   "Moses Moody": "Out",
+   "Mouhamed Gueye": "Out",
+   "Moussa Cisse": "Available",
+   "Moussa Diabate": "Available",
+   "Myles Turner": "Out",
+   "Myron Gardner": "Available",
+   "Nae'Qwan Tomlin": "Out",
+   "Naji Marshall": "Available",
+   "Nate Ament": "Out",
+   "Nate Bittle": "Available",
+   "Naz Reid": "Available",
+   "Neemias Queta": "Available",
+   "Nic Claxton": "Available",
+   "Nickeil Alexander-Walker": "Available",
+   "Nikola Jokic": "Available",
+   "Nikola Jovic": "Available",
+   "Nikola Topic": "Out",
+   "Noa Essengue": "Available",
+   "Noah Clowney": "Available",
+   "Noah Penda": "Out",
+   "Nolan Traore": "Out",
+   "Norman Powell": "Available",
+   "OG Anunoby": "Questionable",
+   "Obi Toppin": "Available",
+   "Olivier-Maxence Prosper": "Available",
+   "Orlando Robinson": "Available",
+   "Oscar Tshiebwe": "Out",
+   "Oso Ighodaro": "Available",
+   "Otega Oweh": "Available",
+   "Ousmane Dieng": "Out",
+   "P.J. Washington": "Out",
+   "Paolo Banchero": "Out",
+   "Pascal Siakam": "Available",
+   "Patrick Williams": "Out",
+   "Paul George": "Out",
+   "Paul Reed": "Available",
+   "Payton Pritchard": "Available",
+   "Pelle Larsson": "Probable",
+   "Peyton Watson": "Available",
+   "Precious Achiuwa": "Available",
+   "Quadir Copeland": "Out",
+   "Quentin Grimes": "Available",
+   "Quenton Jackson": "Out",
+   "Quinten Post": "Out",
+   "RJ Barrett": "Out",
+   "Rafael Castro": "Out",
+   "Rasheer Fleming": "Available",
+   "Rayan Rupert": "Available",
+   "Reece Beekman": "Out",
+   "Reed Sheppard": "Available",
+   "Richie Saunders": "Out",
+   "Robert Williams III": "Out",
+   "Rocco Zikarsky": "Out",
+   "Ronald Holland II": "Available",
+   "Rudy Gobert": "Out",
+   "Rui Hachimura": "Out",
+   "Ryan Dunn": "Available",
+   "Ryan Kalkbrenner": "Available",
+   "Ryan Rollins": "Out",
+   "Saddiq Bey": "Probable",
+   "Sam Merrill": "Available",
+   "Sandro Mamukelashvili": "Available",
+   "Santi Aldama": "Available",
+   "Scoot Henderson": "Available",
+   "Scottie Barnes": "Out",
+   "Scotty Pippen Jr.": "Available",
+   "Sean Pedulla": "Available",
+   "Sergio de Larrea": "Available",
+   "Shaedon Sharpe": "Out",
+   "Shai Gilgeous-Alexander": "Out",
+   "Simone Fontecchio": "Available",
+   "Sion James": "Available",
+   "Spencer Jones": "Out",
+   "Stephen Curry": "Probable",
+   "Stephon Castle": "Out",
+   "Steven Adams": "Out",
+   "Svi Mykhailiuk": "Available",
+   "T.J. McConnell": "Available",
+   "Tacko Fall": "Available",
+   "Tari Eason": "Available",
+   "Tarik Biberovic": "Available",
+   "Taurean Prince": "Out",
+   "Terrence Shannon Jr": "Questionable",
+   "Thomas Sorber": "Out",
+   "Tim Hardaway Jr.": "Questionable",
+   "Tobe Awaka": "Available",
+   "Tobi Lawal": "Out",
+   "Tobias Harris": "Out",
+   "Tolu Smith": "Available",
+   "Tony Bradley": "Available",
+   "Toumani Camara": "Available",
+   "Trayce Jackson-Davis": "Out",
+   "Tre Johnson": "Available",
+   "Tre Jones": "Available",
+   "Tre Mann": "Available",
+   "Trendon Watford": "Available",
+   "Trevon Brazile": "Out",
+   "Trey Alexander": "Out",
+   "Trey Murphy III": "Out",
+   "Tristan Vukcevic": "Out",
+   "Tristan da Silva": "Available",
+   "Ty Jerome": "Out",
+   "Tyler Bilodeau": "Out",
+   "Tyler Herro": "Out",
+   "Tyrese Haliburton": "Out",
+   "Tyrese Maxey": "Available",
+   "Tyrese Proctor": "Available",
+   "Ugonna Onyenso": "Available",
+   "VJ Edgecombe": "Out",
+   "Victor Wembanyama": "Available",
+   "Vit Krejci": "Out",
+   "Vladislav Goldin": "Available",
+   "Walker Kessler": "Questionable",
+   "Walter Clayton Jr.": "Available",
+   "Wendell Carter Jr.": "Available",
+   "Will Richard": "Available",
+   "Will Riley": "Out",
+   "Yanic Konan Niederhauser": "Out",
+   "Yaxel Lendeborg": "Available",
+   "Yves Missi": "Available",
+   "Zaccharie Risacher": "Available",
+   "Zach Collins": "Available",
+   "Zach Edey": "Out",
+   "Zach LaVine": "Out",
+   "Zack Austin": "Out",
+   "Zeke Nnaji": "Out",
+   "Ziaire Williams": "Out",
+   "Zion Williamson": "Probable",
+   "Zuby Ejiofor": "Available",
+   "Zyon Pullin": "Available"
+  },
+  "upcoming": {
+   "Aaron Wiggins": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Adou Thiero": {
+    "matchup": "LAL@CHI",
+    "status": "Available",
+    "team": "Los Angeles Lakers",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Ajay Mitchell": {
+    "matchup": "UTA@OKC",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Anthony Edwards": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Asa Newell": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Ben Sheppard": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Ben Simmons": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Bones Hyland": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Brandin Podziemski": {
+    "matchup": "BKN@GSW",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "Cason Wallace": {
+    "matchup": "UTA@OKC",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Chet Holmgren": {
+    "matchup": "UTA@OKC",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Coby White": {
+    "matchup": "CLE@CHA",
+    "status": "Out",
+    "team": "Charlotte Hornets",
+    "tip": "2027-01-02T13:00:00-05:00"
+   },
+   "De'Andre Hunter": {
+    "matchup": "SAC@PHX",
+    "status": "Questionable",
+    "team": "Sacramento Kings",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "De'Anthony Melton": {
+    "matchup": "BKN@GSW",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "Derrick Jones Jr.": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Dillon Brooks": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Gabe Vincent": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Gary Payton II": {
+    "matchup": "BKN@GSW",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "Henri Veesaar": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Herbert Jones": {
+    "matchup": "MIA@NOP",
+    "status": "Questionable",
+    "team": "New Orleans Pelicans",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Ja Morant": {
+    "matchup": "BOS@POR",
+    "status": "Questionable",
+    "team": "Portland Trail Blazers",
+    "tip": "2027-01-02T22:00:00-05:00"
+   },
+   "Jalen Johnson": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Jalen Smith": {
+    "matchup": "LAL@CHI",
+    "status": "Out",
+    "team": "Chicago Bulls",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Jalen Williams": {
+    "matchup": "UTA@OKC",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Jarrett Allen": {
+    "matchup": "CLE@CHA",
+    "status": "Questionable",
+    "team": "Cleveland Cavaliers",
+    "tip": "2027-01-02T13:00:00-05:00"
+   },
+   "Jaylen Clark": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Jaylon Tyson": {
+    "matchup": "CLE@CHA",
+    "status": "Questionable",
+    "team": "Cleveland Cavaliers",
+    "tip": "2027-01-02T13:00:00-05:00"
+   },
+   "Jimmy Butler III": {
+    "matchup": "BKN@GSW",
+    "status": "Out",
+    "team": "Golden State Warriors",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "Joan Beringer": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Jock Landale": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Jonathan Kuminga": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Jordan Clarkson": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "New York Knicks",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Josh Giddey": {
+    "matchup": "LAL@CHI",
+    "status": "Questionable",
+    "team": "Chicago Bulls",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Koa Peat": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Kon Knueppel": {
+    "matchup": "CLE@CHA",
+    "status": "Out",
+    "team": "Charlotte Hornets",
+    "tip": "2027-01-02T13:00:00-05:00"
+   },
+   "Kris Dunn": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Landry Shamet": {
+    "matchup": "NYK@DEN",
+    "status": "Doubtful",
+    "team": "New York Knicks",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Leaky Black": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Sacramento Kings",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Mark Williams": {
+    "matchup": "SAC@PHX",
+    "status": "Out",
+    "team": "Phoenix Suns",
+    "tip": "2027-01-02T21:00:00-05:00"
+   },
+   "Michael Porter Jr.": {
+    "matchup": "MIA@NOP",
+    "status": "Questionable",
+    "team": "New Orleans Pelicans",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Miles McBride": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "New York Knicks",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Mohamed Diawara": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "New York Knicks",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Mouhamed Gueye": {
+    "matchup": "DAL@ATL",
+    "status": "Out",
+    "team": "Atlanta Hawks",
+    "tip": "2027-01-02T19:30:00-05:00"
+   },
+   "Nae'Qwan Tomlin": {
+    "matchup": "CLE@CHA",
+    "status": "Out",
+    "team": "Cleveland Cavaliers",
+    "tip": "2027-01-02T13:00:00-05:00"
+   },
+   "Nolan Traore": {
+    "matchup": "BKN@GSW",
+    "status": "Out",
+    "team": "Brooklyn Nets",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "OG Anunoby": {
+    "matchup": "NYK@DEN",
+    "status": "Questionable",
+    "team": "New York Knicks",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Pelle Larsson": {
+    "matchup": "MIA@NOP",
+    "status": "Probable",
+    "team": "Miami Heat",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Quentin Grimes": {
+    "matchup": "LAL@CHI",
+    "status": "Available",
+    "team": "Los Angeles Lakers",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Quenton Jackson": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Rui Hachimura": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Saddiq Bey": {
+    "matchup": "MIA@NOP",
+    "status": "Probable",
+    "team": "New Orleans Pelicans",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Shaedon Sharpe": {
+    "matchup": "BOS@POR",
+    "status": "Out",
+    "team": "Portland Trail Blazers",
+    "tip": "2027-01-02T22:00:00-05:00"
+   },
+   "Spencer Jones": {
+    "matchup": "NYK@DEN",
+    "status": "Out",
+    "team": "Denver Nuggets",
+    "tip": "2027-01-02T17:00:00-05:00"
+   },
+   "Stephen Curry": {
+    "matchup": "BKN@GSW",
+    "status": "Probable",
+    "team": "Golden State Warriors",
+    "tip": "2027-01-02T20:30:00-05:00"
+   },
+   "Terrence Shannon Jr": {
+    "matchup": "MIN@IND",
+    "status": "Questionable",
+    "team": "Minnesota Timberwolves",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Thomas Sorber": {
+    "matchup": "UTA@OKC",
+    "status": "Out",
+    "team": "Oklahoma City Thunder",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Tim Hardaway Jr.": {
+    "matchup": "MIA@NOP",
+    "status": "Questionable",
+    "team": "Miami Heat",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Tyrese Haliburton": {
+    "matchup": "MIN@IND",
+    "status": "Out",
+    "team": "Indiana Pacers",
+    "tip": "2027-01-02T19:00:00-05:00"
+   },
+   "Vit Krejci": {
+    "matchup": "BOS@POR",
+    "status": "Out",
+    "team": "Portland Trail Blazers",
+    "tip": "2027-01-02T22:00:00-05:00"
+   },
+   "Walker Kessler": {
+    "matchup": "LAL@CHI",
+    "status": "Questionable",
+    "team": "Los Angeles Lakers",
+    "tip": "2027-01-02T20:00:00-05:00"
+   },
+   "Zion Williamson": {
+    "matchup": "MIA@NOP",
+    "status": "Probable",
+    "team": "New Orleans Pelicans",
+    "tip": "2027-01-02T19:00:00-05:00"
+   }
+  }
+ },
+ "rotowire": {
+  "_seeded": true,
+  "seen": [
+   "nba545568",
+   "nba545578",
+   "nba545579",
+   "nba545582",
+   "nba545583",
+   "nba545585",
+   "nba545586",
+   "nba545587",
+   "nba545590",
+   "nba545592",
+   "nba545593",
+   "nba545595",
+   "nba545597",
+   "nba545598",
+   "nba545599",
+   "nba545603",
+   "nba545604",
+   "nba545605",
+   "nba545606",
+   "nba545613",
+   "nba545615",
+   "nba545616",
+   "nba545621",
+   "nba545626",
+   "nba545630",
+   "nba545632",
+   "nba545631",
+   "nba545635",
+   "nba545636",
+   "nba545645",
+   "nba545646",
+   "nba545647",
+   "nba545650",
+   "nba545652",
+   "nba545662",
+   "nba545666",
+   "nba545668",
+   "nba545669",
+   "nba545670",
+   "nba545671",
+   "nba545672",
+   "nba545675",
+   "nba545674",
+   "nba545677",
+   "nba545678",
+   "nba545679",
+   "nba545680",
+   "nba545681",
+   "nba545687",
+   "nba545689",
+   "nba545690",
+   "nba545691",
+   "nba545693",
+   "nba545699",
+   "nba545702",
+   "nba545709",
+   "nba545711",
+   "nba545713",
+   "nba545715",
+   "nba545722",
+   "nba545726",
+   "nba545727",
+   "nba545730",
+   "nba545732",
+   "nba545733",
+   "nba545734",
+   "nba545737",
+   "nba545738",
+   "nba545741",
+   "nba545742",
+   "nba545746",
+   "nba545753",
+   "nba545756",
+   "nba545758",
+   "nba545762",
+   "nba545763",
+   "nba545765",
+   "nba545770",
+   "nba545771",
+   "nba545783",
+   "nba545786",
+   "nba545787",
+   "nba545788",
+   "nba545794",
+   "nba545795",
+   "nba545797",
+   "nba545804",
+   "nba545806",
+   "nba545813",
+   "nba545814",
+   "nba545815",
+   "nba545818",
+   "nba545820",
+   "nba545821",
+   "nba545822",
+   "nba545824",
+   "nba545825",
+   "nba545828",
+   "nba545830",
+   "nba545832",
+   "nba545839",
+   "nba545842",
+   "nba545843",
+   "nba545850",
+   "nba545853",
+   "nba545854",
+   "nba545855",
+   "nba545856",
+   "nba545862",
+   "nba545863",
+   "nba545865",
+   "nba545866",
+   "nba545868",
+   "nba545869",
+   "nba545870",
+   "nba545871",
+   "nba545873",
+   "nba545875",
+   "nba545876",
+   "nba545877",
+   "nba545879",
+   "nba545881",
+   "nba545885",
+   "nba545889",
+   "nba545890",
+   "nba545891",
+   "nba545897",
+   "nba545899",
+   "nba545903",
+   "nba545905",
+   "nba545909",
+   "nba545910",
+   "nba545917",
+   "nba545919",
+   "nba545934",
+   "nba545943",
+   "nba545946",
+   "nba545956",
+   "nba545971",
+   "nba545972",
+   "nba545975",
+   "nba545976",
+   "nba545978",
+   "nba545979",
+   "nba545983",
+   "nba545986",
+   "nba545989",
+   "nba545991",
+   "nba545995",
+   "nba545998",
+   "nba546011",
+   "nba546016",
+   "nba546021",
+   "nba546022",
+   "nba546023",
+   "nba546024",
+   "nba546026",
+   "nba546027",
+   "nba546028",
+   "nba546029",
+   "nba546030",
+   "nba546031",
+   "nba546032",
+   "nba546033",
+   "nba546034",
+   "nba546036",
+   "nba546037",
+   "nba546038",
+   "nba546040",
+   "nba546041",
+   "nba546042",
+   "nba546044",
+   "nba546045",
+   "nba546047",
+   "nba546048",
+   "nba546049",
+   "nba546053",
+   "nba546057",
+   "nba546059",
+   "nba546062",
+   "nba546063",
+   "nba546069",
+   "nba546071",
+   "nba546083",
+   "nba546105",
+   "nba546106",
+   "nba546112",
+   "nba546116",
+   "nba546121",
+   "nba546124",
+   "nba546126",
+   "nba546127",
+   "nba546128",
+   "nba546133",
+   "nba546138",
+   "nba546142",
+   "nba546146",
+   "nba546147",
+   "nba546154",
+   "nba546156",
+   "nba546159",
+   "nba546161",
+   "nba546169",
+   "nba546173",
+   "nba546174",
+   "nba546175",
+   "nba546176",
+   "nba546178",
+   "nba546180",
+   "nba546181",
+   "nba546182",
+   "nba546184",
+   "nba546183",
+   "nba546185",
+   "nba546186",
+   "nba546187",
+   "nba546189",
+   "nba546188",
+   "nba546190",
+   "nba546191",
+   "nba546192",
+   "nba546196",
+   "nba546195",
+   "nba546197",
+   "nba546201",
+   "nba546202",
+   "nba546208",
+   "nba546211",
+   "nba546212",
+   "nba546214",
+   "nba546223",
+   "nba546226",
+   "nba546230",
+   "nba546231",
+   "nba546235",
+   "nba546239",
+   "nba546240",
+   "nba546243",
+   "nba546247",
+   "nba546253",
+   "nba546257",
+   "nba546261",
+   "nba546263",
+   "nba546264",
+   "nba546267",
+   "nba546268",
+   "nba546273",
+   "nba546274",
+   "nba546285",
+   "nba546286",
+   "nba546290",
+   "nba546304",
+   "nba546307",
+   "nba546326",
+   "nba546327",
+   "nba546334",
+   "nba546336",
+   "nba546342",
+   "nba546343",
+   "nba546344",
+   "nba546350",
+   "nba546348",
+   "nba546354",
+   "nba546355",
+   "nba546357",
+   "nba546368",
+   "nba546373",
+   "nba546376",
+   "nba546378",
+   "nba546384",
+   "nba546387",
+   "nba546388",
+   "nba546389",
+   "nba546391",
+   "nba546393",
+   "nba546394",
+   "nba546395",
+   "nba546397",
+   "nba546398",
+   "nba546399",
+   "nba546400",
+   "nba546401",
+   "nba546402",
+   "nba546403",
+   "nba546404",
+   "nba546405",
+   "nba546406",
+   "nba546407",
+   "nba546408",
+   "nba546411",
+   "nba546412",
+   "nba546416",
+   "nba546420",
+   "nba546424",
+   "nba546429",
+   "nba546431",
+   "nba546432",
+   "nba546436",
+   "nba546443",
+   "nba546446",
+   "nba546448",
+   "nba546452",
+   "nba546454",
+   "nba546458",
+   "nba546471",
+   "nba546480",
+   "nba546479",
+   "nba546487",
+   "nba546490",
+   "nba546494",
+   "nba546503",
+   "nba546508",
+   "nba546507",
+   "nba546511",
+   "nba546512",
+   "nba546515",
+   "nba546516",
+   "nba546517",
+   "nba546519",
+   "nba546520",
+   "nba546521",
+   "nba546522",
+   "nba546525",
+   "nba546527",
+   "nba546526",
+   "nba546531",
+   "nba546532",
+   "nba546533",
+   "nba546537",
+   "nba546538",
+   "nba546541",
+   "nba546542",
+   "nba546546",
+   "nba546549",
+   "nba546551",
+   "nba546556",
+   "nba546558",
+   "nba546560",
+   "nba546561",
+   "nba546562",
+   "nba546565",
+   "nba546567",
+   "nba546568",
+   "nba546569",
+   "nba546570",
+   "nba546571",
+   "nba546575",
+   "nba546580",
+   "nba546596",
+   "nba546598",
+   "nba546602",
+   "nba546604",
+   "nba546609",
+   "nba546613",
+   "nba546616",
+   "nba546618",
+   "nba546620",
+   "nba546624",
+   "nba546637",
+   "nba546646",
+   "nba546649",
+   "nba546650",
+   "nba546651",
+   "nba546653",
+   "nba546655",
+   "nba546658",
+   "nba546660",
+   "nba546664",
+   "nba546665",
+   "nba546671",
+   "nba546673",
+   "nba546674",
+   "nba546676",
+   "nba546679",
+   "nba546680",
+   "nba546684",
+   "nba546692",
+   "nba546694",
+   "nba546695",
+   "nba546696",
+   "nba546699",
+   "nba546703",
+   "nba546709",
+   "nba546711",
+   "nba546716",
+   "nba546717",
+   "nba546720",
+   "nba546723",
+   "nba546727",
+   "nba546732",
+   "nba546742",
+   "nba546744",
+   "nba546746",
+   "nba546747",
+   "nba546748",
+   "nba546752",
+   "nba546753",
+   "nba546754",
+   "nba546759",
+   "nba546762"
+  ]
+ },
+ "sent": {
+  "ace bailey|QUESTIONABLE": 1798868003.1406019,
+  "baba miller|QUESTIONABLE": 1798868003.140587,
+  "caleb martin|QUESTIONABLE": 1798868003.140565,
+  "cooper flagg|QUESTIONABLE": 1798868003.140572,
+  "daniel gafford|QUESTIONABLE": 1798868003.140558,
+  "devin carter|QUESTIONABLE": 1798868003.14055,
+  "jakob poeltl|QUESTIONABLE": 1798867882.1298382,
+  "jalen wilson|AVAILABLE": 1798866049.7466295,
+  "jaxson hayes|QUESTIONABLE": 1798868003.1405947,
+  "jayson tatum|QUESTIONABLE": 1798868003.1405296,
+  "kentavious caldwellpope|QUESTIONABLE": 1798867637.8879216,
+  "marcus sasser|BUY": 1798862206.070726,
+  "marcus smart|QUESTIONABLE": 1798868003.1405797,
+  "mitchell robinson|QUESTIONABLE": 1798868003.1405418,
+  "morez johnson|BUY": 1798862206.070709,
+  "moussa cisse|BUY": 1798862206.0707343,
+  "paul george|QUESTIONABLE": 1798866250.907535,
+  "paul george|UPDATE": 1798866308.1202054,
+  "tristan vukcevic|AVAILABLE": 1798866250.907545,
+  "vj edgecombe|QUESTIONABLE": 1798867637.887912,
+  "zaccharie risacher|BUY": 1798862206.0707421
+ }
+}
